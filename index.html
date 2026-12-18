@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="เว็บรวมโปรเจกต์สาธารณะของ CodeLV8 เดิมชื่อ Dekwatdesign รวมแอป เครื่องมือ เกม และสกิล AI">
+  <meta name="theme-color" content="#f8f7ff">
+  <title>CodeLV8 · คลังโปรเจกต์</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./catalog.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#catalog">ข้ามไปที่รายการโปรเจกต์</a>
+  <header class="site-header wrapper">
+    <a class="wordmark" href="./" aria-label="CodeLV8 หน้าแรก"><b>8</b> CodeLV8</a>
+    <a class="github-link" href="https://github.com/codelv8-org">GitHub <span aria-hidden="true">↗</span></a>
+  </header>
+  <main class="wrapper">
+    <section class="hero" aria-labelledby="title">
+      <div class="intro">
+        <p class="former-name">เดิมชื่อ Dekwatdesign</p>
+        <h1 id="title">คลังโปรเจกต์<br><span>CodeLV8</span></h1>
+        <p>รวมผลงานสาธารณะตั้งแต่ยุค Dekwatdesign ถึง CodeLV8 ทั้งเว็บ แอป เกม เครื่องมือ และสกิล AI</p>
+        <a class="primary" href="#catalog">ดูโปรเจกต์ <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="studio-mark" aria-hidden="true"><div class="mark-top">Dekwatdesign ↗ CodeLV8</div><div class="mark-eight">8</div><div class="mark-bottom">PROJECT ARCHIVE</div></div>
+    </section>
+    <section class="catalog" id="catalog" aria-labelledby="catalog-title">
+      <div class="section-heading">
+        <h2 id="catalog-title">สำรวจโปรเจกต์</h2>
+        <p id="results-count" role="status"></p>
+      </div>
+      <div id="controls" class="controls" hidden>
+        <label class="search">ค้นหาโปรเจกต์
+          <input id="query" type="search" placeholder="ชื่อ ภาษา หรือคำอธิบาย">
+        </label>
+        <label>ค่าย
+          <select id="owner">
+            <option value="">ทุกค่าย</option>
+            <option value="codelv8-org">CodeLV8</option>
+            <option value="dekwatdesign">Dekwatdesign</option>
+          </select>
+        </label>
+        <label>ประเภท
+          <select id="category">
+            <option value="">ทุกประเภท</option>
+          </select>
+        </label>
+      </div>
+      <ul class="projects" id="projects"></ul>
+      <div class="empty" id="empty" hidden>
+        <p>ไม่พบโปรเจกต์ที่ตรงกับตัวกรอง</p>
+        <button type="button" id="reset">ล้างการค้นหาและตัวกรอง</button>
+      </div>
+      <noscript><p>เปิด JavaScript เพื่อใช้การค้นหา หรือดูรายการบน <a href="https://github.com/orgs/codelv8-org/repositories">CodeLV8</a> และ <a href="https://github.com/dekwatdesign?tab=repositories">Dekwatdesign</a></p></noscript>
+    </section>
+  </main>
+  <footer class="wrapper footer">
+    <span>CodeLV8 · เดิมชื่อ Dekwatdesign</span>
+    <a href="https://github.com/codelv8-org/projects">ซอร์สโค้ดของเว็บ</a>
+  </footer>
+</body>
+</html>
